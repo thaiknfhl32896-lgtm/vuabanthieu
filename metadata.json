@@ -1,0 +1,6 @@
+{
+  "name": "Nhịp Sống — Đánh Giá Thói Quen & Cảnh Báo Khoa Học",
+  "description": "Công cụ tương tác tự đánh giá thói quen hàng ngày (trà sữa, giấc ngủ, màn hình, vận động, rác nhựa, nước lọc), tính toán mức độ rủi ro bằng biểu đồ trực quan và đưa ra khuyến nghị trích từ dữ liệu khoa học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
